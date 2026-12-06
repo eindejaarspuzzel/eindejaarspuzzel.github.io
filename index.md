@@ -17,9 +17,18 @@ In 2026 brengen we onze tweede eindejaarspuzzel uit. Deze nieuwe puzzel zit opni
 
 
 
+## Teaser 2026
+De startdatum van de puzzel kondigen we aan in een teaseropgave.
+
+<p>
+  <img src="puzzel-2026-teaser.png" alt="teaser eindejaarspuzzel 2026" width="80%" style="margin: 54px auto 54px;">
+</p>
+
+
+
 ## Opgaven
 
-De opgaven van 2026 zijn nog niet beschikbaar. Wil je op de hoogte blijven, dan kun je alvast een berichtje sturen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a> of het onderstaande formuliertje invullen.
+De opgaven van 2026 zijn nog niet beschikbaar. Wil je op de hoogte blijven, dan kun je alvast een berichtje sturen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a> of het onderstaande formulier invullen.
 
 <!-- <p class="button">
 <a href="mailto:eindejaarspuzzel@gmail.com">
