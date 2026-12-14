@@ -17,18 +17,21 @@ In 2026 brengen we onze tweede eindejaarspuzzel uit. Deze nieuwe puzzel zit opni
 
 
 
-## Teaser 2026
-De startdatum van de puzzel kondigen we aan in een teaseropgave.
+## Opgaven 2026
 
-<p>
-  <img src="puzzel-2026-teaser.png" alt="teaser eindejaarspuzzel 2026" width="80%" style="margin: 54px auto 54px;">
+De opgaven van de eindejaarspuzzel editie 2026 kun je hieronder downloaden.
+
+<p class="button">
+<a href="puzzel-2026-opgave.pdf">
+Eindejaarspuzzel 2026 <i class="fa fa-puzzle-piece"></i>
+</a>
 </p>
 
+Deelnemen kan alleen of in groep. Wel vragen we jullie om geen antwoorden of hints te delen tussen teams vóór de deadline op **15 januari 2027**. Meer informatie over de spelregels vind je in het voorwoord van de puzzel.
 
+We wensen jullie naast een fijne eindejaarsperiode ook alvast heel veel puzzelplezier toe!
 
-## Opgaven
-
-De opgaven van 2026 zijn nog niet beschikbaar. Wil je op de hoogte blijven, dan kun je alvast een berichtje sturen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a> of het onderstaande formulier invullen.
+<!-- Wil je op de hoogte blijven, dan kun je alvast een berichtje sturen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a> of het onderstaande formulier invullen. -->
 
 <!-- <p class="button">
 <a href="mailto:eindejaarspuzzel@gmail.com">
@@ -36,7 +39,7 @@ Hou mij op de hoogte! <i class="fa fa-paper-plane"></i>
 </a>
 </p> -->
 
-<form id="signup">
+<!-- <form id="signup">
   <label for="email">E-mailadres</label>
   <input type="email" id="email" name="email" required maxlength="64" autocomplete="email">
   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -45,7 +48,52 @@ Hou mij op de hoogte! <i class="fa fa-paper-plane"></i>
   <p class="button"><button type="submit">Hou mij op de hoogte! <i class="fa fa-paper-plane"></i></button></p>
 </form>
 <p id="status" role="status" aria-live="polite"></p>
-<script src="localscript-mail.js"></script>
+<script src="localscript-mail.js"></script> -->
+
+
+
+## Vragen
+
+Als je denkt een fout te hebben gevonden in een van de opgaves, dan kan je die melden door te mailen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a>. Wij beantwoorden geen inhoudelijke vragen over de puzzel.
+
+
+
+<!-- ## Contacteer ons
+
+Voor vragen/opmerkingen naar volgend jaar toe zijn we nog steeds bereikbaar via <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a>.
+Houd er wel rekening mee dat die mailbox in het tussenseizoen slechts sporadisch gemonitord wordt. -->
+
+
+
+## Teaser
+Met deze teaser kondigden we eerder de startdatum van de puzzel aan:
+
+<p>
+  <img src="puzzel-2026-teaser.png" alt="teaser eindejaarspuzzel 2026" width="60%" style="margin: 54px auto 54px;border-radius:20px;">
+</p>
+
+
+
+## Vorige edities
+
+Weet je niet waar je moet beginnen? Bekijk dan de opgaves en oplossingen van de voorgaande eindejaarspuzzel. Dit geeft je een idee van de te volgen richting.
+
+| Opgave                              | Oplossingen                              | Hints |
+|-------------------------------------|------------------------------------------|-------|
+| <a href="2025/puzzel-2025-opgave.pdf"> opgave 2025 <i class="fa fa-download"></i></a> | <a href="2025/puzzel-2025-oplossingen.pdf"> oplossingen 2025 <i class="fa fa-download"></i></a> | <a href="2025/puzzel-2025-hints.pdf"> hints 2025 <i class="fa fa-download"></i></a> |
+
+Voor de volledigheid kun je hier ook de originele reeks eindejaarspuzzels van de Belgische defensie terugvinden.
+
+| Opgave                              | Oplossingen                              |
+|----------------------------------------|----------------------------------------|
+| <a href="vorige_edities/puzzel-2024-opgave.pdf"> opgave 2024 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2024-oplossingen.pdf"> oplossingen 2024 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2023-opgave.pdf"> opgave 2023 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2023-oplossingen.pdf"> oplossingen 2023 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2022-opgave-erratum.pdf"> opgave 2022 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2022-oplossingen.pdf"> oplossingen 2022 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2021-opgave.pdf"> opgave 2021 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2021-oplossingen.pdf"> oplossingen 2021 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2020-opgave.pdf"> opgave 2020 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2020-oplossingen.pdf"> oplossingen 2020 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2019-opgave.pdf"> opgave 2019 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2019-oplossingen.pdf"> oplossingen 2019 <i class="fa fa-download"></i></a> |
+| <a href="vorige_edities/puzzel-2018-opgave.pdf"> opgave 2018 <i class="fa fa-download"></i></a> | <a href="vorige_edities/puzzel-2018-oplossingen.pdf"> oplossingen 2018 <i class="fa fa-download"></i></a> |
+
 
 
 
@@ -56,54 +104,3 @@ Hou mij op de hoogte! <i class="fa fa-paper-plane"></i>
 
   <p>Het was enorm spannend aan de absolute top van het klassement: twee teams bleven nek aan nek en het verschil werd uiteindelijk gemaakt met slechts een half punt! Het waren <b>Wessel, Barry, Ruben en Thomas</b> die de topscore van 160,5 punten behaalden. Omdat het zo close was, willen we ook een eervolle vermelding geven aan <b>de Pseudoku’s</b> met 160 punten. Proficiat aan beide teams, maar evenzeer proficiat én bedankt aan alle andere deelnemende ploegen.</p>
 </details>
-
-
-
-<!--
-## Contacteer ons
-
-Voor vragen/opmerkingen naar volgend jaar toe zijn we nog steeds bereikbaar via <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a>. Houd er wel rekening mee dat die mailbox in het tussenseizoen slechts sporadisch gemonitord wordt.
--->
-
-
-
-<!--
-## Regels
-
-Deelnemen kan alleen of in groep en je kan gebruikmaken van alle bronnen die je ter beschikking hebt. Wel vragen we jullie om geen antwoorden of hints te delen tussen teams vóór de deadline op **30 januari 2026**. Meer informatie vind je in het voorwoord van de puzzel.
-
-## Vragen
-
-Als je denkt een fout te hebben gevonden in een van de opgaves, dan kan je die melden door te mailen naar <a href="mailto:eindejaarspuzzel@gmail.com">eindejaarspuzzel@gmail.com</a>. Wij beantwoorden geen inhoudelijke vragen over de puzzel.
--->
-
-
-
-## Vorige edities
-
-Weet je niet waar je moet beginnen? Bekijk dan de opgaves en oplossingen van de voorgaande eindejaarspuzzel. Dit geeft je een idee van de te volgen richting.
-
-| Opgave                              | Oplossingen                              | Hints |
-|-------------------------------------|------------------------------------------|-------|
-| <a href="2025/2025_opgave.pdf"> opgave 2025 <i class="fa fa-download"></i></a> | <a href="2025/2025_oplossingen.pdf"> oplossingen 2025 <i class="fa fa-download"></i></a> | <a href="2025/2025_hints.pdf"> hints 2025 <i class="fa fa-download"></i></a> |
-
-Voor de volledigheid kun je hier ook de originele reeks eindejaarspuzzels van de Belgische defensie terugvinden.
-
-| Opgave                              | Oplossingen                              |
-|----------------------------------------|----------------------------------------|
-| <a href="vorige_edities/2024_opgave_nl.pdf"> opgave 2024 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2024_oplossingen_NL.pdf"> oplossingen 2024 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2023_opgave_nl.pdf"> opgave 2023 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2023_oplossingen_NL.pdf"> oplossingen 2023 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2022_opgave_nl_erratum.pdf"> opgave 2022 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2022_oplossingen_NL.pdf"> oplossingen 2022 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2021_opgave_NL.pdf"> opgave 2021 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2021_oplossingen_nl.pdf"> oplossingen 2021 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2020_opgave_NL.pdf"> opgave 2020 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2020_oplossingen_NL.pdf"> oplossingen 2020 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2019_opgave_NL.pdf"> opgave 2019 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2019_oplossingen_NL.pdf"> oplossingen 2019 <i class="fa fa-download"></i></a> |
-| <a href="vorige_edities/2018_opgave_NL.pdf"> opgave 2018 <i class="fa fa-download"></i></a> | <a href="vorige_edities/2018_oplossingen_NL.pdf"> oplossingen 2018 <i class="fa fa-download"></i></a> |
-
-
-
-<!-- ## Teaser
-Met deze teaser kondigden we eerder de startdatum van de puzzel aan:
-
-<p>
-  <img src="vorige_edities/puzzel-2025-teaser.png" alt="teaser eindejaarspuzzel 2025" width="80%" style="margin: 54px auto 54px;">
-</p> -->
